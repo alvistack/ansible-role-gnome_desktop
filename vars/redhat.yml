@@ -20,5 +20,7 @@ _dnf:
   - { state: latest, name: "@gnome-desktop" }
   - { state: latest, name: gnome-browser-connector }
   - { state: latest, name: gnome-tweaks }
+  - { state: latest, name: wl-clipboard }
+  - { state: latest, name: xclip }
   - { state: latest, name: xorg-x11-server-Xorg }
   - { state: latest, name: xorg-x11-server-Xwayland }

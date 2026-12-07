@@ -24,5 +24,7 @@ _apt:
   - { state: latest, name: gnome-shell-extension-prefs }
   - { state: latest, name: gnome-system-tools }
   - { state: latest, name: gnome-tweaks }
+  - { state: latest, name: wl-clipboard }
+  - { state: latest, name: xclip }
   - { state: latest, name: xserver-xorg }
   - { state: latest, name: xwayland }
